@@ -1,12 +1,12 @@
-# Contributing to Helium
+# Contributing to Hedia
 
-This repository contains Helium's Chromium patches and source files for every
+This repository contains Hedia's Chromium patches and source files for every
 platform, resources, and development tooling. Packaging and build environments
 live in the platform repositories:
 
-- [Helium for macOS](https://github.com/imputnet/helium-macos)
-- [Helium for Linux](https://github.com/imputnet/helium-linux)
-- [Helium for Windows](https://github.com/imputnet/helium-windows)
+- [Hedia for macOS](https://github.com/imputnet/helium-macos)
+- [Hedia for Linux](https://github.com/imputnet/helium-linux)
+- [Hedia for Windows](https://github.com/imputnet/helium-windows)
 
 The same contribution guidelines apply to all platform repos.
 
@@ -48,7 +48,7 @@ can be applied there too.
 ## Working with patches
 
 Changes to existing Chromium files are maintained as quilt patches
-applied on top of Chromium. Files that Helium adds live in `chromium/`
+applied on top of Chromium. Files that Hedia adds live in `chromium/`
 instead, at the same path they have in the Chromium source tree.
 
 - Don't edit files in `patches/` directly unless you know exactly what
@@ -57,15 +57,15 @@ instead, at the same path they have in the Chromium source tree.
   affected patch.
 - Keep patch ordering and ownership intact.
 - Edit files in `chromium/` directly. Patches in this repository must not touch
-  them, and new Helium-authored files go to `chromium/`, not into a patch.
+  them, and new Hedia-authored files go to `chromium/`, not into a patch.
 - Every patch applies on every platform. Keep platform-specific changes in
-  `patches/helium/<platform>/` and gate them with `is_mac`, `is_linux` or
+  `patches/hedia/<platform>/` and gate them with `is_mac`, `is_linux` or
   `is_win` in GN, and `BUILDFLAG(IS_MAC)` and the like in code, unless the
   file is only built on that platform.
 - The platform repositories only keep patches for sources that just that
   platform downloads, such as Sparkle and WinSparkle.
 - Files added by ungoogled-chromium patches stay in their patches.
-- Code vendored from brave-core lives in `chromium/brave/`, with Helium's
+- Code vendored from brave-core lives in `chromium/brave/`, with Hedia's
   changes applied. Update it with `devutils/import_brave.py`, which merges
   upstream changes into each file.
 - Follow the existing vendor grouping under `patches/` unless maintainers
@@ -86,12 +86,12 @@ When working in a platform repository, the usual workflow is:
 ## Code style
 
 - Follow Chromium style and conventions.
-- Prefer existing Chromium or Helium patterns over introducing new abstractions.
+- Prefer existing Chromium or Hedia patterns over introducing new abstractions.
 - Keep changes focused and minimal.
 - Proofread surrounding code before submitting.
-- When adding new Helium-authored files to the Chromium tree, include the Helium
+- When adding new Hedia-authored files to the Chromium tree, include the Hedia
   copyright header used in other files in `chromium/`.
-- Refer to existing Helium patches for guidance if necessary.
+- Refer to existing Hedia patches for guidance if necessary.
 
 ## Git style
 
@@ -104,11 +104,11 @@ obviously.
 Examples of titles from recent history as of writing:
 
 ```
-- helium/ui/layout: add a ⌘+S shortcut to toggle vertical tabs
-- helium/ui/pdf-viewer: fix stuck width when sidebar's collapsed
+- hedia/ui/layout: add a ⌘+S shortcut to toggle vertical tabs
+- hedia/ui/pdf-viewer: fix stuck width when sidebar's collapsed
 - deps: update ublock to 1.70.0
 - merge: update to chromium 146.0.7680.75
-- helium/core/keyboard-shortcuts: update command state correctly
+- hedia/core/keyboard-shortcuts: update command state correctly
 ```
 
 The part before the colon should describe the area being changed (scope),
@@ -129,7 +129,7 @@ in most places (such as GitHub). For example, this final commit title is
 exactly 72 characters long:
 
 ```
-helium/ui/customize: add change wallpaper button, fix visibility (#1053)
+hedia/ui/customize: add change wallpaper button, fix visibility (#1053)
 ```
 
 If a multi-commit pull request contains uninformative or malformed commit
@@ -171,7 +171,7 @@ changes into several follow-up PRs if necessary.
 
 ## Licensing
 
-By contributing to Helium, you agree that your changes will be licensed under
+By contributing to Hedia, you agree that your changes will be licensed under
 the repository's existing licensing terms.
 
 <!-- Long referenced links -->

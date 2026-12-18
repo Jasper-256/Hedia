@@ -6,14 +6,14 @@
 #define CHROME_BROWSER_CHANNEL_SELECTION_H_
 
 #include <string>
-namespace helium {
+namespace hedia {
 
-constexpr const char kChannelCommandLine[] = "helium-update-channel";
+constexpr const char kChannelCommandLine[] = "hedia-update-channel";
 
 constexpr const char kChannelStable[] = "stable";
 constexpr const char kChannelBeta[] = "beta";
 
 std::string GetSelectedChannel();
 
-}  // namespace helium
+}  // namespace hedia
 #endif  /* CHROME_BROWSER_CHANNEL_SELECTION_H_ */

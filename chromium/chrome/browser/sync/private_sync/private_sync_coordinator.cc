@@ -60,7 +60,7 @@ using ProviderState = PrivateSyncProviderHost::State;
 using syncer::SyncVaultStoreError;
 
 // Where a provider that keeps the vault key stores its wrapped copy.
-constexpr char kKeyEnvelopeObjectId[] = "helium-vault-key-envelope-v1";
+constexpr char kKeyEnvelopeObjectId[] = "hedia-vault-key-envelope-v1";
 
 PrivateSyncError ToPrivateSyncError(ProviderError error) {
   switch (error) {
@@ -318,7 +318,7 @@ syncer::CustomSyncBackendStatus PrivateSyncCoordinator::GetBackendStatus()
 std::string PrivateSyncCoordinator::GetBackendNamespace() const {
   std::optional<private_sync_prefs::Configuration> configuration =
       private_sync_prefs::ReadConfiguration(*prefs_);
-  return configuration ? "helium-private-sync:" + configuration->vault_uuid
+  return configuration ? "hedia-private-sync:" + configuration->vault_uuid
                        : std::string();
 }
 

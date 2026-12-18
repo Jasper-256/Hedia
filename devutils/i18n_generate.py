@@ -2,7 +2,7 @@
 # You can use, redistribute, and/or modify this source code under
 # the terms of the GPL-3.0 license that can be found in the LICENSE file.
 """
-String extraction from Helium patches for translation.
+String extraction from Hedia patches for translation.
 """
 
 import subprocess
@@ -136,12 +136,12 @@ def extract_strings(repo_root, platforms_dir):
         for source in extract_grit_strings(path.read_text(), True):
             yield from to_source_format(path.relative_to(sources_dir).as_posix(), *source)
 
-    onboarding_path = platforms_dir / "onboarding" / "helium_onboarding_strings.grdp"
+    onboarding_path = platforms_dir / "onboarding" / "hedia_onboarding_strings.grdp"
     if onboarding_path.exists():
         onboarding_text = onboarding_path.read_text()
         for source in extract_grit_strings(onboarding_text, True):
             yield from to_source_format(
-                'components/helium_onboarding/helium_onboarding_strings.grdp', *source)
+                'components/hedia_onboarding/hedia_onboarding_strings.grdp', *source)
 
 
 def run(args, repo_root):

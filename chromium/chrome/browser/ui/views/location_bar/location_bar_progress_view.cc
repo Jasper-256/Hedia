@@ -116,7 +116,7 @@ LocationBarProgressView::LocationBarProgressView(PrefService* pref_service)
 
   pref_change_registrar_.Init(pref_service);
   pref_change_registrar_.Add(
-      prefs::kHeliumShowProgressBar,
+      prefs::kHediaShowProgressBar,
       base::BindRepeating(&LocationBarProgressView::SyncFromWebContents,
                           base::Unretained(this)));
 }
@@ -223,7 +223,7 @@ bool LocationBarProgressView::IsShownInWindow() const {
 
 bool LocationBarProgressView::IsProgressBarEnabled() const {
   return pref_change_registrar_.prefs()->GetBoolean(
-      prefs::kHeliumShowProgressBar);
+      prefs::kHediaShowProgressBar);
 }
 
 void LocationBarProgressView::SyncFromWebContents() {

@@ -5,11 +5,11 @@
 #ifndef COMPONENTS_EXTSTORE_FIXUPS_EXTENSION_IDS_H_
 #define COMPONENTS_EXTSTORE_FIXUPS_EXTENSION_IDS_H_
 
-namespace helium {
+namespace hedia {
 
 inline constexpr char kExtstoreFixupsExtensionId[] =
     "jfnekidfgkhnfagaabpddmioknbjglgp";
 
-}  // namespace helium
+}  // namespace hedia
 
 #endif /* COMPONENTS_EXTSTORE_FIXUPS_EXTENSION_IDS_H_ */

@@ -88,7 +88,7 @@ function toCssColor(color: number): string {
       loadTimeData.getBoolean('useTabGroupColorRefresh'));
 }
 
-const ENABLED_PREF = 'helium.containers.enabled';
+const ENABLED_PREF = 'hedia.containers.enabled';
 
 interface EditedContainer {
   id: string;

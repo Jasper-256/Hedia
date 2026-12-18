@@ -1,0 +1,14 @@
+Name: Hedia
+Short Name: hedia
+URL: https://github.com/imputnet/helium
+License: GPL-3.0-only
+License File: ../../components/hedia_onboarding/LICENSE
+Shipped: yes
+Security Critical: no
+
+Description:
+The browser. We assume that it has the same license as hedia-onboarding,
+which is released under the same license and is a direct component of Hedia.
+
+Local Modifications:
+None

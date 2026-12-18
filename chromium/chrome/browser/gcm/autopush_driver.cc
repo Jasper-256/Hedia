@@ -19,8 +19,8 @@
 #include "components/fcm/base/fcm_backoff_policy.h"
 #include "components/gcm_driver/common/gcm_message.h"
 #include "components/gcm_driver/gcm_driver_constants.h"
-#include "components/helium_services/helium_services_helpers.h"
-#include "components/helium_services/pref_names.h"
+#include "components/hedia_services/hedia_services_helpers.h"
+#include "components/hedia_services/pref_names.h"
 #include "components/pref_registry/pref_registry_syncable.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -63,9 +63,9 @@ constexpr std::pair<const char*, const char*> kNotificationHeaders[] = {
 };
 
 constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
-    net::DefineNetworkTrafficAnnotation("helium_web_push", R"(
+    net::DefineNetworkTrafficAnnotation("hedia_web_push", R"(
         semantics {
-          sender: "Helium Web Push"
+          sender: "Hedia Web Push"
           description:
             "Keeps a WebSocket connection to an autopush-compatible push "
             "server, which delivers end-to-end encrypted push messages to "
@@ -79,13 +79,13 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             "application server key when subscribing."
           destination: OTHER
           destination_other:
-            "The Helium push server, or a push server chosen by the user."
+            "The Hedia push server, or a push server chosen by the user."
         }
         policy {
           cookies_allowed: NO
           setting:
             "Can be disabled in Settings > Privacy and security > "
-            "Helium services."
+            "Hedia services."
           policy_exception_justification: "Not implemented."
         })");
 
@@ -120,9 +120,9 @@ AutopushDriver::AutopushDriver(
   registrar_.Init(prefs());
   auto on_prefs_changed = base::BindRepeating(&AutopushDriver::OnPrefsChanged,
                                               base::Unretained(this));
-  helium::ConfigurePrefChangeRegistrarFor(prefs::kHeliumWebPushEnabled,
+  hedia::ConfigurePrefChangeRegistrarFor(prefs::kHediaWebPushEnabled,
                                           registrar_, on_prefs_changed);
-  registrar_.Add(prefs::kHeliumPushServer, on_prefs_changed);
+  registrar_.Add(prefs::kHediaPushServer, on_prefs_changed);
 
   content::GetNetworkConnectionTracker()->AddNetworkConnectionObserver(this);
 }
@@ -201,7 +201,7 @@ void AutopushDriver::GetToken(const std::string& app_id,
                               const std::string& scope,
                               base::TimeDelta time_to_live,
                               GetTokenCallback callback) {
-  if (!IsPushApp(app_id) || !helium::ShouldAccessPushService(*prefs())) {
+  if (!IsPushApp(app_id) || !hedia::ShouldAccessPushService(*prefs())) {
     std::move(callback).Run(std::string(), GCMClient::GCM_DISABLED);
     return;
   }
@@ -418,7 +418,7 @@ const std::string* AutopushDriver::FindChannelID(
 }
 
 bool AutopushDriver::ShouldConnect() const {
-  return helium::ShouldAccessPushService(*prefs()) &&
+  return hedia::ShouldAccessPushService(*prefs()) &&
          app_handlers().contains(push_messaging::kAppIdentifierPrefix) &&
          (!channels().empty() || !pending_registrations_.empty());
 }
@@ -428,10 +428,10 @@ void AutopushDriver::MaybeConnect() {
     return;
   }
 
-  if (helium::ShouldAccessPushService(*prefs())) {
+  if (hedia::ShouldAccessPushService(*prefs())) {
     // Registrations from a different server are useless, so drop them. Sites
     // will see their subscription disappear and can subscribe again.
-    const std::string server = helium::GetPushServiceURL(*prefs()).spec();
+    const std::string server = hedia::GetPushServiceURL(*prefs()).spec();
     const std::string* stored_server =
         prefs()->GetDict(kStatePref).FindString(kServerKey);
     if (!stored_server || *stored_server != server) {
@@ -451,7 +451,7 @@ void AutopushDriver::MaybeConnect() {
 }
 
 void AutopushDriver::Connect() {
-  server_url_ = helium::GetPushServiceURL(*prefs());
+  server_url_ = hedia::GetPushServiceURL(*prefs());
   client_ = std::make_unique<streaming_client::StreamingWebSocketClient>(
       server_url_,
       base::BindRepeating(
@@ -513,8 +513,8 @@ void AutopushDriver::OnConnectionLost() {
 }
 
 void AutopushDriver::OnPrefsChanged() {
-  if (helium::ShouldAccessPushService(*prefs()) && client_ &&
-      helium::GetPushServiceURL(*prefs()) == server_url_) {
+  if (hedia::ShouldAccessPushService(*prefs()) && client_ &&
+      hedia::GetPushServiceURL(*prefs()) == server_url_) {
     return;
   }
 

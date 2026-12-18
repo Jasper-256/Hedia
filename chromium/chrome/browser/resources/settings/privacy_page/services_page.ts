@@ -26,16 +26,16 @@ import type {
   DropdownMenuOptionList,
   SettingsDropdownMenuElement,
 } from '../controls/settings_dropdown_menu.js';
-import type {HeliumServicesChangeHandler} from './changelog_proxy.js';
-import {HeliumServicesChangeHandlerImpl} from './changelog_proxy.js';
+import type {HediaServicesChangeHandler} from './changelog_proxy.js';
+import {HediaServicesChangeHandlerImpl} from './changelog_proxy.js';
 import {getTemplate} from './services_page.html.js';
 
-const SettingsHeliumServicesPageElementBase = WebUiListenerMixin(
+const SettingsHediaServicesPageElementBase = WebUiListenerMixin(
     I18nMixin(PrefServiceObserverMixin(PolymerElement)));
 
 // Frontend-only pref that mirrors the local state crash reporting mode.
 const CRASH_REPORTING_PREF_KEY =
-    'synthetic.settings.helium.crash_reporting_mode';
+    'synthetic.settings.hedia.crash_reporting_mode';
 
 enum CrashReportingMode {
   DISABLED = -1,
@@ -43,18 +43,18 @@ enum CrashReportingMode {
   AUTOMATIC = 1,
 }
 
-interface HeliumCrashReportingState {
+interface HediaCrashReportingState {
   mode: CrashReportingMode;
   managed: boolean;
 }
 
-export class SettingsHeliumServicesPageElement extends
-    SettingsHeliumServicesPageElementBase {
-  private changeProxy_: HeliumServicesChangeHandler =
-      HeliumServicesChangeHandlerImpl.getInstance();
+export class SettingsHediaServicesPageElement extends
+    SettingsHediaServicesPageElementBase {
+  private changeProxy_: HediaServicesChangeHandler =
+      HediaServicesChangeHandlerImpl.getInstance();
 
   static get is() {
-    return 'settings-helium-services-page';
+    return 'settings-hedia-services-page';
   }
 
   static get template() {
@@ -71,29 +71,29 @@ export class SettingsHeliumServicesPageElement extends
         value: () => [
           {
             value: CrashReportingMode.DISABLED,
-            name: loadTimeData.getString('heliumCrashReportingDisabled'),
+            name: loadTimeData.getString('hediaCrashReportingDisabled'),
           },
           {
             value: CrashReportingMode.ASK,
-            name: loadTimeData.getString('heliumCrashReportingAsk'),
+            name: loadTimeData.getString('hediaCrashReportingAsk'),
           },
           {
             value: CrashReportingMode.AUTOMATIC,
-            name: loadTimeData.getString('heliumCrashReportingAutomatic'),
+            name: loadTimeData.getString('hediaCrashReportingAutomatic'),
           },
         ],
       },
       originOverridePref_: Object,
       pushServerMode_: {
         type: String,
-        value: 'helium',
+        value: 'hedia',
       },
       pushServerPref_: Object,
       servicesEnabledPref_: Object,
       userConsentedPref_: Object,
       webPushAvailable_: {
         type: Boolean,
-        value: () => loadTimeData.getBoolean('heliumWebPushAvailable'),
+        value: () => loadTimeData.getBoolean('hediaWebPushAvailable'),
       },
       webPushPref_: Object,
     };
@@ -123,11 +123,11 @@ export class SettingsHeliumServicesPageElement extends
     super.connectedCallback();
 
     this.mirrorPrefs({
-      'helium.services.enabled': 'servicesEnabledPref_',
-      'helium.services.origin_override': 'originOverridePref_',
-      'helium.services.push_server': 'pushServerPref_',
-      'helium.services.user_consented': 'userConsentedPref_',
-      'helium.services.web_push': 'webPushPref_',
+      'hedia.services.enabled': 'servicesEnabledPref_',
+      'hedia.services.origin_override': 'originOverridePref_',
+      'hedia.services.push_server': 'pushServerPref_',
+      'hedia.services.user_consented': 'userConsentedPref_',
+      'hedia.services.web_push': 'webPushPref_',
     });
   }
 
@@ -156,14 +156,14 @@ export class SettingsHeliumServicesPageElement extends
   override ready() {
     super.ready();
     this.requestChangelog();
-    const update = (state: HeliumCrashReportingState) =>
+    const update = (state: HediaCrashReportingState) =>
         this.setCrashReportingState_(state);
-    this.addWebUiListener('helium-crash-reporting-change', update);
-    sendWithPromise<HeliumCrashReportingState>('getHeliumCrashReporting')
+    this.addWebUiListener('hedia-crash-reporting-change', update);
+    sendWithPromise<HediaCrashReportingState>('getHediaCrashReporting')
         .then(update);
   }
 
-  private async setCrashReportingState_(state: HeliumCrashReportingState) {
+  private async setCrashReportingState_(state: HediaCrashReportingState) {
     const pref: chrome.settingsPrivate.PrefObject<number> = {
       key: CRASH_REPORTING_PREF_KEY,
       type: chrome.settingsPrivate.PrefType.NUMBER,
@@ -180,7 +180,7 @@ export class SettingsHeliumServicesPageElement extends
   private onCrashReportingChange_(event: Event) {
     const control = event.target as SettingsDropdownMenuElement;
     const mode = Number.parseInt(control.getSelectedValue(), 10);
-    chrome.send('setHeliumCrashReportingMode', [mode]);
+    chrome.send('setHediaCrashReportingMode', [mode]);
   }
 
   protected onOriginOverrideKeydown_(event: KeyboardEvent) {
@@ -203,12 +203,12 @@ export class SettingsHeliumServicesPageElement extends
     }
 
     PrefService.getInstance().setPrefValue(
-        'helium.services.origin_override', target.value);
+        'hedia.services.origin_override', target.value);
   }
 
   private onPushServerPrefChanged_(server: string) {
-    // An empty server means the Helium one, so show the choice that's used.
-    this.pushServerMode_ = server ? 'custom' : 'helium';
+    // An empty server means the Hedia one, so show the choice that's used.
+    this.pushServerMode_ = server ? 'custom' : 'hedia';
   }
 
   private isCustomPushServer_(mode: string) {
@@ -218,7 +218,7 @@ export class SettingsHeliumServicesPageElement extends
   private onPushServerModeChange_(event: CustomEvent<{value: string}>) {
     this.pushServerMode_ = event.detail.value;
     if (!this.isCustomPushServer_(this.pushServerMode_)) {
-      PrefService.getInstance().setPrefValue('helium.services.push_server', '');
+      PrefService.getInstance().setPrefValue('hedia.services.push_server', '');
     }
   }
 
@@ -226,7 +226,7 @@ export class SettingsHeliumServicesPageElement extends
     const target = event.target as CrInputElement;
     if (!target.invalid) {
       PrefService.getInstance().setPrefValue(
-          'helium.services.push_server', target.value);
+          'hedia.services.push_server', target.value);
     }
   }
 
@@ -237,8 +237,8 @@ export class SettingsHeliumServicesPageElement extends
 
 declare global {
     interface HTMLElementTagNameMap {
-      'settings-helium-services-page': SettingsHeliumServicesPageElement;
+      'settings-hedia-services-page': SettingsHediaServicesPageElement;
     }
 }
 
-customElements.define(SettingsHeliumServicesPageElement.is, SettingsHeliumServicesPageElement);
+customElements.define(SettingsHediaServicesPageElement.is, SettingsHediaServicesPageElement);

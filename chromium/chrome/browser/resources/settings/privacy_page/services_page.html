@@ -45,18 +45,18 @@
     }
 </style>
 
-<settings-subpage page-title="$i18n{heliumServicesTitle}" route-path$="[[routePath]]">
+<settings-subpage page-title="$i18n{hediaServicesTitle}" route-path$="[[routePath]]">
 <div class="cr-col first">
     <template is="dom-if" if="[[!userConsentedPref_.value]]">
         <div class="cr-row" id="onboarding-notice">
             <div id="onboarding-text">
                   <cr-icon icon="cr:security" aria-hidden="true"></cr-icon>
-                  <span>$i18n{heliumServicesSetupPendingText}</span>
+                  <span>$i18n{hediaServicesSetupPendingText}</span>
             </div>
             <cr-button
                 class="action-button"
                 on-click="onServicesPendingButtonClick_">
-                $i18n{heliumServicesSetupPendingButton}
+                $i18n{hediaServicesSetupPendingButton}
             </cr-button>
         </div>
     </template>
@@ -64,77 +64,77 @@
     <template is="dom-if" if="[[userConsentedPref_.value]]">
         <template is="dom-if" if="[[changes_.length]]">
           <div id="changelog-notice">
-            <div id="changelog-title">$i18n{heliumSchemaUpdatedTitle}</div>
+            <div id="changelog-title">$i18n{hediaSchemaUpdatedTitle}</div>
             <ul>
                 <template is="dom-repeat" items="[[changes_]]" as="change">
                     <li>[[change]]</li>
                 </template>
             </ul>
             <div id="changelog-description">
-                $i18n{heliumSchemaUpdatedDescription}
+                $i18n{hediaSchemaUpdatedDescription}
             </div>
             <div id="changelog-notice-actions">
-                <cr-button on-click="onAcknowledgedChangelog_">$i18n{heliumGotIt}</cr-button>
+                <cr-button on-click="onAcknowledgedChangelog_">$i18n{hediaGotIt}</cr-button>
                 <cr-checkbox id="checkbox" checked="{{ignoreChecked_}}">
-                    $i18n{heliumSchemaIgnore}
+                    $i18n{hediaSchemaIgnore}
                 </cr-checkbox>
             </div>
           </div>
         </template>
     <settings-toggle-button id="servicesToggleButton"
-        pref-key="helium.services.enabled"
-        label="$i18n{heliumServicesToggle}"
-        sub-label="$i18n{heliumServicesToggleDescription}">
+        pref-key="hedia.services.enabled"
+        label="$i18n{hediaServicesToggle}"
+        sub-label="$i18n{hediaServicesToggleDescription}">
     </settings-toggle-button>
     <div class="cr-col">
         <cr-collapse id="servicesCollapse" opened="[[servicesEnabledPref_.value]]">
             <settings-toggle-button id="extProxyToggleButton"
-                pref-key="helium.services.ext_proxy"
-                label="$i18n{heliumExtProxyToggle}"
-                sub-label="$i18n{heliumExtProxyToggleDescription}">
+                pref-key="hedia.services.ext_proxy"
+                label="$i18n{hediaExtProxyToggle}"
+                sub-label="$i18n{hediaExtProxyToggleDescription}">
             </settings-toggle-button>
             <settings-toggle-button id="bangToggleButton"
-                pref-key="helium.services.bangs"
-                label="$i18n{heliumBangsToggle}"
-                sub-label="$i18n{heliumBangsToggleDescription}">
+                pref-key="hedia.services.bangs"
+                label="$i18n{hediaBangsToggle}"
+                sub-label="$i18n{hediaBangsToggleDescription}">
             </settings-toggle-button>
             <if expr="use_renderer_spellchecker">
                 <settings-toggle-button id="spellcheckToggleButton"
-                    pref-key="helium.services.spellcheck_files"
-                    label="$i18n{heliumSpellcheckToggle}"
-                    sub-label="$i18n{heliumSpellcheckToggleDescription}">
+                    pref-key="hedia.services.spellcheck_files"
+                    label="$i18n{hediaSpellcheckToggle}"
+                    sub-label="$i18n{hediaSpellcheckToggleDescription}">
                 </settings-toggle-button>
             </if>
             <settings-toggle-button id="updatesToggleButton"
-                pref-key="helium.services.browser_updates"
-                label="$i18n{heliumUpdatesToggle}"
-                sub-label="$i18n{heliumUpdatesToggleDescription}">
+                pref-key="hedia.services.browser_updates"
+                label="$i18n{hediaUpdatesToggle}"
+                sub-label="$i18n{hediaUpdatesToggleDescription}">
             </settings-toggle-button>
             <settings-toggle-button id="filterlistToggleButton"
-                pref-key="helium.services.ublock_assets"
-                label="$i18n{heliumUboToggle}"
-                sub-label="$i18n{heliumUboToggleDescription}">
+                pref-key="hedia.services.ublock_assets"
+                label="$i18n{hediaUboToggle}"
+                sub-label="$i18n{hediaUboToggleDescription}">
             </settings-toggle-button>
             <settings-toggle-button id="connectivityCheckToggleButton"
-                pref-key="helium.services.connectivity_check"
-                label="$i18n{heliumConnectivityCheckToggle}"
-                sub-label="$i18n{heliumConnectivityCheckToggleDescription}">
+                pref-key="hedia.services.connectivity_check"
+                label="$i18n{hediaConnectivityCheckToggle}"
+                sub-label="$i18n{hediaConnectivityCheckToggleDescription}">
             </settings-toggle-button>
             <template is="dom-if" if="[[webPushAvailable_]]">
             <settings-toggle-button id="webPushToggleButton"
-                pref-key="helium.services.web_push"
-                label="$i18n{heliumWebPushToggle}"
-                sub-label="$i18n{heliumWebPushToggleDescription}">
+                pref-key="hedia.services.web_push"
+                label="$i18n{hediaWebPushToggle}"
+                sub-label="$i18n{hediaWebPushToggleDescription}">
             </settings-toggle-button>
             <cr-collapse opened="[[webPushPref_.value]]">
                 <div id="pushServer">
                     <cr-radio-group selected="[[pushServerMode_]]"
                         on-selected-changed="onPushServerModeChange_">
-                        <cr-radio-button name="helium"
-                            label="$i18n{heliumPushServerHelium}">
+                        <cr-radio-button name="hedia"
+                            label="$i18n{hediaPushServerHedia}">
                         </cr-radio-button>
                         <cr-radio-button name="custom"
-                            label="$i18n{heliumPushServerCustom}">
+                            label="$i18n{hediaPushServerCustom}">
                         </cr-radio-button>
                     </cr-radio-group>
                     <cr-input
@@ -146,9 +146,9 @@
                         on-change="onPushServerChange_"
                         type="url"
                         maxlength="256"
-                        aria-label="$i18n{heliumPushServerLabel}"
+                        aria-label="$i18n{hediaPushServerLabel}"
                         auto-validate
-                        error-message="$i18n{heliumPushServerInvalid}"
+                        error-message="$i18n{hediaPushServerInvalid}"
                         spellcheck="false">
                     </cr-input>
                 </div>
@@ -159,14 +159,14 @@
     </template>
     <div class="cr-row hr">
       <div class="flex label-wrapper" aria-hidden="true">
-        <div class="label">$i18n{heliumCrashReportingTitle}</div>
+        <div class="label">$i18n{hediaCrashReportingTitle}</div>
         <div class="cr-secondary-text label">
-          $i18n{heliumCrashReportingDescription}
+          $i18n{hediaCrashReportingDescription}
         </div>
       </div>
       <settings-dropdown-menu id="crashReportingControl"
-        label="$i18n{heliumCrashReportingTitle}"
-        pref-key="synthetic.settings.helium.crash_reporting_mode"
+        label="$i18n{hediaCrashReportingTitle}"
+        pref-key="synthetic.settings.hedia.crash_reporting_mode"
         menu-options="[[crashReportingOptions_]]"
         no-set-pref
         on-settings-control-change="onCrashReportingChange_">
@@ -178,15 +178,15 @@
 <div class="cr-row">
   <div class="flex">
     <div class="flex label-wrapper">
-        <div class="label">$i18n{heliumOriginOverride}</div>
+        <div class="label">$i18n{hediaOriginOverride}</div>
         <div class="cr-secondary-text label">
-            $i18n{heliumOriginOverrideDescription}
+            $i18n{hediaOriginOverrideDescription}
             <br><br>
-            <b>$i18n{heliumOriginOverrideDescriptionWarning}</b>
+            <b>$i18n{hediaOriginOverrideDescriptionWarning}</b>
         </div>
     </div>
     <cr-input
-        id="heliumOriginOverride"
+        id="hediaOriginOverride"
         placeholder="https://services.helium.imput.net"
         value="[[originOverridePref_.value]]"
         pattern="https://.*"
@@ -194,9 +194,9 @@
         on-change="onOriginOverrideChange_"
         type="url"
         maxlength="128"
-        aria-label="$i18n{heliumOriginOverrideLabel}"
+        aria-label="$i18n{hediaOriginOverrideLabel}"
         auto-validate
-        error-message="$i18n{heliumOriginOverrideInvalidOrigin}"
+        error-message="$i18n{hediaOriginOverrideInvalidOrigin}"
         spellcheck="false">
     </cr-input>
   </div>

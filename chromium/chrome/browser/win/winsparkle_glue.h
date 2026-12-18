@@ -8,13 +8,13 @@
 class PrefService;
 class Profile;
 
-namespace helium {
+namespace hedia {
 
 bool WinSparkleEnabled(PrefService* prefs);
 void InitializeWinSparkle(Profile* profile);
 bool ApplicationIsNearlyUpdated();
 bool MaybeElevateSystemUpdateOnRelaunch();
 
-}  // namespace helium
+}  // namespace hedia
 
 #endif  // CHROME_BROWSER_WIN_WINSPARKLE_GLUE_H_

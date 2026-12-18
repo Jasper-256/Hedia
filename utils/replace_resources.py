@@ -4,7 +4,7 @@
 # You can use, redistribute, and/or modify this source code under
 # the terms of the GPL-3.0 license that can be found in the LICENSE file.
 """
-Replaces Chromium resources with Helium assets.
+Replaces Chromium resources with Hedia assets.
 """
 
 from pathlib import Path
@@ -13,7 +13,7 @@ import sys
 
 
 def copy_resources(resource_list, resource_dir, chromium_dir):
-    """Copy each listed Helium asset to its targets in the Chromium tree."""
+    """Copy each listed Hedia asset to its targets in the Chromium tree."""
     resource_dir = Path(resource_dir)
     chromium_dir = Path(chromium_dir)
 
@@ -50,7 +50,7 @@ def main():
     """CLI entrypoint"""
     if len(sys.argv) != 4:
         print(
-            "Usage: python3 replace_resources.py <helium_resources.txt> " \
+            "Usage: python3 replace_resources.py <hedia_resources.txt> " \
             "<resources_dir> <chromium_src_dir>"
         )
         sys.exit(1)

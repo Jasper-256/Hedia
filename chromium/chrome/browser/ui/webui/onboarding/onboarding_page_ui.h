@@ -9,23 +9,23 @@
 #include "content/public/browser/web_ui_controller.h"
 #include "content/public/browser/webui_config.h"
 
-class HeliumOnboardingPage;
+class HediaOnboardingPage;
 
-class HeliumOnboardingPageConfig
-    : public content::DefaultWebUIConfig<HeliumOnboardingPage> {
+class HediaOnboardingPageConfig
+    : public content::DefaultWebUIConfig<HediaOnboardingPage> {
  public:
-  HeliumOnboardingPageConfig()
-      : DefaultWebUIConfig(content::kChromeUIScheme, chrome::kHeliumSetupHost) {
+  HediaOnboardingPageConfig()
+      : DefaultWebUIConfig(content::kChromeUIScheme, chrome::kHediaSetupHost) {
   }
 };
 
-class HeliumOnboardingPage : public content::WebUIController {
+class HediaOnboardingPage : public content::WebUIController {
  public:
-  explicit HeliumOnboardingPage(content::WebUI* web_ui);
+  explicit HediaOnboardingPage(content::WebUI* web_ui);
 
-  HeliumOnboardingPage(const HeliumOnboardingPage&) = delete;
-  HeliumOnboardingPage& operator=(const HeliumOnboardingPage&) = delete;
-  ~HeliumOnboardingPage() override;
+  HediaOnboardingPage(const HediaOnboardingPage&) = delete;
+  HediaOnboardingPage& operator=(const HediaOnboardingPage&) = delete;
+  ~HediaOnboardingPage() override;
 };
 
 #endif  // CHROME_BROWSER_UI_WEBUI_ONBOARDING_ONBOARDING_PAGE_UI_H_

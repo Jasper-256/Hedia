@@ -20,7 +20,7 @@ from pathlib import Path
 
 GOOGLESOURCE = 'https://chromium.googlesource.com'
 
-# of the helium-chromium checkout that this is in
+# of the hedia-chromium checkout that this is in
 CHROMIUM_VERSION = (Path(__file__).resolve().parents[2] /
                     'chromium_version.txt').read_text(encoding='utf-8').strip()
 

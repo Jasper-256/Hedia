@@ -3,19 +3,19 @@
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
     "source": "chrome/app/settings_chromium_strings.grdp",
     "context": "Description for the memory saver mode setting",
-    "message": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them."
+    "message": "Hedia frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Hedia fast. Your inactive tabs automatically become active again when you go back to them."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
     "source": "chrome/app/settings_chromium_strings.grdp",
     "context": "Description for the energy saver mode setting",
-    "message": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates."
+    "message": "Hedia conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
     "source": "chrome/app/settings_chromium_strings.grdp",
     "context": "Summary for the preload pages setting",
-    "message": "Helium preloads pages which makes browsing and searching faster."
+    "message": "Hedia preloads pages which makes browsing and searching faster."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -45,7 +45,7 @@
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_MESSAGE",
     "source": "chrome/app/generated_resources.grd",
     "context": "Message for the dialog shown when Full Disk Access is needed to import bookmarks from Safari.",
-    "message": "Helium needs Full Disk Access to import your Bookmarks from Safari."
+    "message": "Hedia needs Full Disk Access to import your Bookmarks from Safari."
   },
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_LINK",
@@ -63,7 +63,7 @@
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
     "source": "chrome/app/generated_resources.grd",
     "context": "Name for bookmark panel folder imported from another browser",
-    "message": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "message": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Hedia</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -78,109 +78,109 @@
     "message": "To continue importing data, first close the browser you're importing from."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Name of the page which controls connectivity to Helium services",
-    "message": "Helium services"
+    "context": "Name of the page which controls connectivity to Hedia services",
+    "message": "Hedia services"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Description of the controls available on the Helium services settings page",
-    "message": "Manage what Helium services are allowed in your browser"
+    "context": "Description of the controls available on the Hedia services settings page",
+    "message": "Manage what Hedia services are allowed in your browser"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
+    "name": "IDS_SETTINGS_HEDIA_SCHEMA_NOTICE_TITLE",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Title of the alert shown when Helium services have a change in behavior",
-    "message": "Updates to Helium services:"
+    "context": "Title of the alert shown when Hedia services have a change in behavior",
+    "message": "Updates to Hedia services:"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SCHEMA_NOTICE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Description of the alert shown when Helium services have a change in behavior",
+    "context": "Description of the alert shown when Hedia services have a change in behavior",
     "message": "These changes are not active until you dismiss this notice."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SCHEMA_IGNORE",
+    "name": "IDS_SETTINGS_HEDIA_SCHEMA_IGNORE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Checkbox label to ignore any future services change alerts",
     "message": "Don't notify me again"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_TOGGLE",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Global toggle for enabling/disabling of all Helium services",
-    "message": "Allow connecting to Helium services"
+    "context": "Global toggle for enabling/disabling of all Hedia services",
+    "message": "Allow connecting to Hedia services"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_TOGGLE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Description of the toggle for enabling/disabling of all Helium services",
-    "message": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work."
+    "context": "Description of the toggle for enabling/disabling of all Hedia services",
+    "message": "When enabled, Hedia will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_OVERRIDE",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Text input for overriding the Helium services server",
-    "message": "Use your own instance of Helium services"
+    "context": "Text input for overriding the Hedia services server",
+    "message": "Use your own instance of Hedia services"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_OVERRIDE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Description of the text input for overriding the Helium services server",
-    "message": "You can host your own instance of Helium services and use it in your browser instead of the default one. HTTPS only."
+    "context": "Description of the text input for overriding the Hedia services server",
+    "message": "You can host your own instance of Hedia services and use it in your browser instead of the default one. HTTPS only."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Warning section of description for overriding the Helium services server",
+    "context": "Warning section of description for overriding the Hedia services server",
     "message": "Do not use this field unless you know exactly what you are doing. Never paste URLs from other people here, they are trying to steal your data. We are not responsible for any damages caused by using a custom server and will not be able to help you."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_OVERRIDE_ARIA_LABEL",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "ARIA label of the text input for overriding the Helium services server",
-    "message": "Custom origin URL for Helium services"
+    "context": "ARIA label of the text input for overriding the Hedia services server",
+    "message": "Custom origin URL for Hedia services"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_INVALID_ORIGIN",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_OVERRIDE_INVALID_ORIGIN",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Validation error shown when the custom Helium services origin is invalid.",
+    "context": "Validation error shown when the custom Hedia services origin is invalid.",
     "message": "Invalid origin"
   },
   {
-    "name": "IDS_APPMENU_TOOLTIP_HELIUM_SERVICES_UPDATE",
+    "name": "IDS_APPMENU_TOOLTIP_HEDIA_SERVICES_UPDATE",
     "source": "chrome/app/chromium_strings.grd",
-    "context": "The tooltip to show for the browser menu when Helium services schema changes",
-    "message": "Helium services have been updated. Please review the changes."
+    "context": "The tooltip to show for the browser menu when Hedia services schema changes",
+    "message": "Hedia services have been updated. Please review the changes."
   },
   {
-    "name": "IDS_HELIUM_SERVICES_SCHEMA_MENU_ITEM",
+    "name": "IDS_HEDIA_SERVICES_SCHEMA_MENU_ITEM",
     "source": "chrome/app/chromium_strings.grd",
-    "context": "Text for the bubble that notifies the user of a schema change in Helium services.",
-    "message": "Review Helium services updates"
+    "context": "Text for the bubble that notifies the user of a schema change in Hedia services.",
+    "message": "Review Hedia services updates"
   },
   {
-    "name": "IDS_APP_MENU_BUTTON_HELIUM_SERVICES_UPDATE",
+    "name": "IDS_APP_MENU_BUTTON_HEDIA_SERVICES_UPDATE",
     "source": "chrome/app/generated_resources.grd",
-    "context": "Short label next to app-menu button when Helium services behavior changes.",
+    "context": "Short label next to app-menu button when Hedia services behavior changes.",
     "message": "Services updated"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_TEXT",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_SETUP_PENDING_TEXT",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description shown in services settings when user has not completed onboarding",
-    "message": "Helium services are not available until setup is complete to ensure your privacy and consent."
+    "message": "Hedia services are not available until setup is complete to ensure your privacy and consent."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_BUTTON",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_SETUP_PENDING_BUTTON",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Button label directing user to complete onboarding",
     "message": "Complete setup"
   },
   {
-    "name": "IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_HELIUM",
+    "name": "IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_HEDIA",
     "source": "components/search_engine_choice_strings.grdp",
     "context": "This is the body text of a dialog where the user can change their default search engine. This string explains that the list of search engines is randomized (not in order of recommendation).",
     "message": "This list of search engines is shown in random order."
@@ -216,88 +216,88 @@
     "message": "Enable quick page link copying with Ctrl+Shift+C"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_EXT_PROXY_TOGGLE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for enabling/disabling of downloading and proxying extensions",
     "message": "Proxy extension downloads and updates"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for enabling/disabling of downloading and proxying extensions",
-    "message": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work."
+    "message": "When enabled, Hedia will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_BANGS_TOGGLE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for enabling/disabling of downloading bangs",
     "message": "Allow downloading the !bangs list"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_BANGS_TOGGLE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for enabling/disabling of downloading bangs",
-    "message": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work."
+    "message": "Hedia will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work."
   },
   {
-    "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
+    "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HEDIA",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Error message when spell dictionary download fails more than once possibly due to a network policy or configuration.",
-    "message": "Please check that Helium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Helium servers."
+    "message": "Please check that Hedia services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Hedia servers."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_SPELLCHECK_TOGGLE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for enabling/disabling of downloading spellcheck files",
     "message": "Allow downloading dictionary files for spell checking"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the for enabling/disabling of downloading spellcheck files",
-    "message": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work."
+    "message": "Hedia will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work."
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "The text label describing the version of the browser, example: Version 57.0.2937.0-r123456 (Developer Build) unknown (64-bit). The suffix of the version (eg. '-r123456') exists only in limited cases.)",
-    "message": "Version <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
+    "message": "Version <ph name=\"HEDIA_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UPDATE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for automatic update downloads",
     "message": "Allow automatic browser updates"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UPDATE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for automatic update downloads",
-    "message": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates."
+    "message": "Hedia will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UPDATE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for automatic update downloads",
     "message": "Allow automatic component updates"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UPDATE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for automatic update downloads",
-    "message": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week."
+    "message": "Hedia will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Hedia package updates at least every week."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UBO",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for uBO filter lists",
     "message": "Allow downloading filter lists for uBlock Origin"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_UBO_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for automatic update downloads",
-    "message": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying."
+    "message": "Hedia will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Hedia. Optional filter lists will be requested without proxying."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -312,10 +312,10 @@
     "message": "Cycle through tabs in most recently used order with Ctrl+Tab"
   },
   {
-    "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HELIUM_SERVICES",
+    "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HEDIA_SERVICES",
     "source": "chrome/app/generated_resources.grd",
     "context": "Service Status",
-    "message": "Component updates are disabled. See Helium services in settings."
+    "message": "Component updates are disabled. See Hedia services in settings."
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
@@ -714,22 +714,22 @@
     "message": "Pinned tabs show up in every window and stay pinned when closed. When disabled, each window keeps its own pinned tabs."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_CONNECTIVITY_CHECK",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_CONNECTIVITY_CHECK",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for detecting captive portals, such as Wi-Fi sign-in pages",
     "message": "Detect network sign-in pages"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_CONNECTIVITY_CHECK_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_CONNECTIVITY_CHECK_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for detecting captive portals, such as Wi-Fi sign-in pages",
-    "message": "When a secure website fails to load, Helium will check whether the network wants you to sign in first, like on hotel or airport Wi-Fi, and can open its sign-in page for you. The check is an empty request that doesn't include any of your data. When disabled, Helium won't run this check."
+    "message": "When a secure website fails to load, Hedia will check whether the network wants you to sign in first, like on hotel or airport Wi-Fi, and can open its sign-in page for you. The check is an empty request that doesn't include any of your data. When disabled, Hedia won't run this check."
   },
   {
-    "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
+    "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HEDIA",
     "source": "chrome/app/settings_chromium_strings.grdp",
     "context": "The description of the checkbox to enable/disable sending omnibox input to the user's default search engine to get additional suggestions.",
-    "message": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito."
+    "message": "When you type in the address bar, Hedia sends what you type to your default search engine to get suggestions. This is off in Incognito."
   },
   {
     "name": "IDS_SETTINGS_ADDRESS_BAR",
@@ -756,7 +756,7 @@
     "message": "Show bookmarks"
   },
   {
-    "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
+    "name": "IDS_SETTINGS_SUGGEST_PREF_HEDIA",
     "source": "chrome/app/shared_settings_strings.grdp",
     "context": "The label of the checkbox to enable/disable sending omnibox input to the user's default search engine to get additional suggestions.",
     "message": "Suggestions from the search engine"
@@ -768,13 +768,13 @@
     "message": "Manage site permissions and content settings (cookies, pop-ups, and more)"
   },
   {
-    "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
+    "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HEDIA",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the section on the Cookies settings page that lets users manage which sites are allowed to use third-party cookies. Explains how to use a wildcard to create an exception for an entire domain.",
     "message": "Affects the sites listed here. Inserting “[*.]” before a domain name creates an exception for the entire domain. For example, adding “[*.]example.com” means that third-party cookies can also be active for second.example.com, because it’s part of example.com."
   },
   {
-    "name": "IDS_SETTINGS_AUTO_PIN_NEW_TAB_GROUPS_HELIUM",
+    "name": "IDS_SETTINGS_AUTO_PIN_NEW_TAB_GROUPS_HEDIA",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Label for the checkbox which enables or disables auto pin new tab groups.",
     "message": "Automatically pin new tab groups to the bookmarks bar"
@@ -919,31 +919,31 @@
     "message": "Selected data is deleted when you close the last window of this profile."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_TITLE",
+    "name": "IDS_SETTINGS_HEDIA_CRASH_REPORTING_TITLE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Title of the setting that controls crash reporting",
     "message": "Crash reporting"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_CRASH_REPORTING_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the setting that controls crash reporting",
-    "message": "Choose whether Helium can ask to send crash reports or send them automatically. Disabling reports will delete all pending reports."
+    "message": "Choose whether Hedia can ask to send crash reports or send them automatically. Disabling reports will delete all pending reports."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DISABLED",
+    "name": "IDS_SETTINGS_HEDIA_CRASH_REPORTING_DISABLED",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Crash reporting option that disables prompts and submissions",
     "message": "Disabled"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_ASK",
+    "name": "IDS_SETTINGS_HEDIA_CRASH_REPORTING_ASK",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Crash reporting option that prompts after a crash",
     "message": "Ask after a crash"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_AUTOMATIC",
+    "name": "IDS_SETTINGS_HEDIA_CRASH_REPORTING_AUTOMATIC",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Crash reporting option that automatically submits reports",
     "message": "Send automatically"
@@ -951,14 +951,14 @@
   {
     "name": "IDS_SETTINGS_NOISE",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Title of the settings page for Helium's fingerprinting protection feature.",
+    "context": "Title of the settings page for Hedia's fingerprinting protection feature.",
     "message": "Fingerprinting protection"
   },
   {
     "name": "IDS_SETTINGS_NOISE_LINK_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the fingerprinting protection link on the Privacy and security settings page.",
-    "message": "Manage how Helium protects you against fingerprinting"
+    "message": "Manage how Hedia protects you against fingerprinting"
   },
   {
     "name": "IDS_SETTINGS_NOISE_TOGGLE_DESCRIPTION",
@@ -969,14 +969,14 @@
   {
     "name": "IDS_SETTINGS_NOISE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Description of how Helium protects against browser fingerprinting.",
-    "message": "When fingerprinting protection is enabled, Helium adds noise to certain browser features to make it harder for sites to track and profile you. Each site sees consistent randomized information during your browsing session to reduce the chances of detection."
+    "context": "Description of how Hedia protects against browser fingerprinting.",
+    "message": "When fingerprinting protection is enabled, Hedia adds noise to certain browser features to make it harder for sites to track and profile you. Each site sees consistent randomized information during your browsing session to reduce the chances of detection."
   },
   {
     "name": "IDS_SETTINGS_NOISE_DISCLAIMER",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Disclaimer shown below the fingerprinting protection description explaining that Helium makes fingerprint recovery harder but cannot prevent fingerprinting completely.",
-    "message": "Fingerprinting cannot be fully prevented, but Helium's analysis defenses make it harder to recover the original fingerprint."
+    "context": "Disclaimer shown below the fingerprinting protection description explaining that Hedia makes fingerprint recovery harder but cannot prevent fingerprinting completely.",
+    "message": "Fingerprinting cannot be fully prevented, but Hedia's analysis defenses make it harder to recover the original fingerprint."
   },
   {
     "name": "IDS_SETTINGS_NOISE_CUSTOM_DESCRIPTION",
@@ -1030,7 +1030,7 @@
     "name": "IDS_SETTINGS_NETWORK_AND_SECURITY_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the settings row that opens the security settings page",
-    "message": "Manage how Helium connects to sites, what privacy signals are allowed, and more"
+    "message": "Manage how Hedia connects to sites, what privacy signals are allowed, and more"
   },
   {
     "name": "IDS_SETTINGS_NETWORK_SECTION_TITLE",
@@ -1063,37 +1063,37 @@
     "message": "Warn about insecure public sites"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_WEB_PUSH",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_WEB_PUSH",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle for receiving web push notifications",
     "message": "Allow receiving push notifications"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_WEB_PUSH_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_WEB_PUSH_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle for receiving web push notifications",
-    "message": "Websites you allow to send notifications can deliver them through a push server, even when they aren't open. Helium only connects to the push server while at least one website is subscribed. Push messages are end-to-end encrypted. When disabled, websites can't subscribe to push notifications."
+    "message": "Websites you allow to send notifications can deliver them through a push server, even when they aren't open. Hedia only connects to the push server while at least one website is subscribed. Push messages are end-to-end encrypted. When disabled, websites can't subscribe to push notifications."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_HELIUM",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_PUSH_SERVER_HEDIA",
     "source": "chrome/app/settings_strings.grdp",
-    "context": "Radio button for using the default Helium push server",
-    "message": "Helium push server"
+    "context": "Radio button for using the default Hedia push server",
+    "message": "Hedia push server"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_CUSTOM",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_PUSH_SERVER_CUSTOM",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Radio button for using a custom push server",
     "message": "Other"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_ARIA_LABEL",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_PUSH_SERVER_ARIA_LABEL",
     "source": "chrome/app/settings_strings.grdp",
     "context": "ARIA label of the text input for a custom push server",
     "message": "Custom push server URL"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_SERVICES_PUSH_SERVER_INVALID",
+    "name": "IDS_SETTINGS_HEDIA_SERVICES_PUSH_SERVER_INVALID",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Validation error shown when the custom push server URL is invalid.",
     "message": "Invalid push server URL"
@@ -1117,55 +1117,55 @@
     "message": "Spacious"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT",
+    "name": "IDS_SETTINGS_HEDIA_PROTECTED_CONTENT",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Name of the protected content site settings page",
     "message": "Protected content"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT_TOGGLE",
+    "name": "IDS_SETTINGS_HEDIA_PROTECTED_CONTENT_TOGGLE",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Toggle that turns protected content playback on or off for all sites",
     "message": "Allow sites to play protected content"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_PROTECTED_CONTENT_TOGGLE_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_PROTECTED_CONTENT_TOGGLE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the toggle that turns protected content playback on or off. The setting is shared by all browser profiles, and turning it off removes the downloaded Widevine component.",
     "message": "This applies to all profiles. If Widevine DRM is installed, turning this off deletes it. You'll be asked before it's downloaded again."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_DRM_DESCRIPTION",
+    "name": "IDS_SETTINGS_HEDIA_DRM_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Description of the Widevine DRM site permission section on the protected content settings page. Widevine is a product name.",
-    "message": "Some streaming sites need Widevine to play protected video and audio. Helium downloads it the first time you allow a site to use it."
+    "message": "Some streaming sites need Widevine to play protected video and audio. Hedia downloads it the first time you allow a site to use it."
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_DRM_ASK",
+    "name": "IDS_SETTINGS_HEDIA_DRM_ASK",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Label for the ask-before-use option of the Widevine DRM site permission.",
     "message": "Sites can ask to use Widevine"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_DRM_OFF",
+    "name": "IDS_SETTINGS_HEDIA_DRM_OFF",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Label for the disabled option of the Widevine DRM site permission.",
     "message": "Don't allow sites to use Widevine"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_DRM_ALLOWED",
+    "name": "IDS_SETTINGS_HEDIA_DRM_ALLOWED",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Heading of the list of sites that are allowed to use Widevine DRM.",
     "message": "Allowed to use Widevine"
   },
   {
-    "name": "IDS_SETTINGS_HELIUM_DRM_BLOCKED",
+    "name": "IDS_SETTINGS_HEDIA_DRM_BLOCKED",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Heading of the list of sites that are not allowed to use Widevine DRM.",
     "message": "Not allowed to use Widevine"
   },
   {
-    "name": "IDS_SITE_SETTINGS_TYPE_HELIUM_DRM",
+    "name": "IDS_SITE_SETTINGS_TYPE_HEDIA_DRM",
     "source": "components/site_settings_strings.grdp",
     "context": "The label used for the Widevine DRM site settings controls, also used mid-sentence. Widevine is a product name.",
     "message": "Widevine DRM"
@@ -1336,7 +1336,7 @@
     "name": "IDS_SETTINGS_CONTAINERS_REMOVE_DESCRIPTION",
     "source": "chrome/app/settings_strings.grdp",
     "context": "Explains what happens when a container is removed.",
-    "message": "Removing this container won’t close its tabs. Helium will delete its cookies and site data on startup once none of its tabs are open or listed under Recently closed."
+    "message": "Removing this container won’t close its tabs. Hedia will delete its cookies and site data on startup once none of its tabs are open or listed under Recently closed."
   },
   {
     "name": "IDS_SETTINGS_HIBERNATED_APPEARANCE_LABEL",
@@ -1372,13 +1372,13 @@
     "name": "IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL",
     "source": "chrome/app/settings_strings.grdp",
     "context": "The sublabel of the check-box that enables the prompt to translate a page.",
-    "message": "When on, Helium will offer to translate sites into your preferred language. It can also automatically translate sites."
+    "message": "When on, Hedia will offer to translate sites into your preferred language. It can also automatically translate sites."
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL_WITH_PDF",
     "source": "chrome/app/settings_strings.grdp",
     "context": "The sublabel of the check-box that enables the prompt to translate a page or PDF.",
-    "message": "When on, Helium will offer to translate sites and PDFs into your preferred language. It can also automatically translate sites."
+    "message": "When on, Hedia will offer to translate sites and PDFs into your preferred language. It can also automatically translate sites."
   },
   {
     "name": "IDS_SETTINGS_TRANSLATE_PAGE_TITLE",
@@ -1441,67 +1441,67 @@
     "message": "Waiting for languages…"
   },
   {
-    "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HELIUM_SERVICES_DISABLED",
+    "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HEDIA_SERVICES_DISABLED",
     "source": "chrome/app/generated_resources.grd",
-    "context": "Subpage summary text for a extension download item that was interrupted because Helium services are disabled.",
-    "message": "Extension downloads are disabled. Enable this feature in Helium services settings and try again."
+    "context": "Subpage summary text for a extension download item that was interrupted because Hedia services are disabled.",
+    "message": "Extension downloads are disabled. Enable this feature in Hedia services settings and try again."
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_EXTENSION_DL_DISABLED",
     "source": "chrome/app/generated_resources.grd",
-    "context": "Status text for when Helium services extension downloading is disabled.",
+    "context": "Status text for when Hedia services extension downloading is disabled.",
     "message": "Extension downloads are disabled"
   },
   {
     "name": "IDS_NTP_CUSTOMIZE_CHROME_CHANGE_WALLPAPER_LABEL",
     "source": "chrome/app/generated_resources.grd",
-    "context": "The label for the action button for changing Helium wallpaper in the New Tab Page customize chrome side panel.",
+    "context": "The label for the action button for changing Hedia wallpaper in the New Tab Page customize chrome side panel.",
     "message": "Change wallpaper"
   },
   {
-    "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
+    "name": "IDS_NEW_TAB_OTR_SUBTITLE_HEDIA",
     "source": "components/new_or_sad_tab_strings.grdp",
     "context": "Subtitle of the Incognito new tab page, explaining to the user that the Incognito mode hides their browsing activity from other people using the same device, and what data is exempt from it.",
-    "message": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity."
+    "message": "Hedia will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity."
   },
   {
-    "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
+    "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HEDIA",
     "source": "chrome/app/generated_resources.grd",
-    "context": "The text explaining the the installation location is a Helium component.",
-    "message": "Helium component"
+    "context": "The text explaining the the installation location is a Hedia component.",
+    "message": "Hedia component"
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_TITLE",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_TITLE",
     "source": "components/new_or_sad_tab_strings.grdp",
-    "context": "Title of the dialog asking whether to send one or more Helium crash reports. The report count is shown for multiple reports. [ICU Syntax]",
+    "context": "Title of the dialog asking whether to send one or more Hedia crash reports. The report count is shown for multiple reports. [ICU Syntax]",
     "message": "{COUNT, plural, =1 {Would you like to send a crash report?} other {Would you like to send # crash reports?}}"
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_DESCRIPTION",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_DESCRIPTION",
     "source": "components/new_or_sad_tab_strings.grdp",
-    "context": "Introductory paragraph shown when one or more Helium crash reports are available.",
-    "message": "Helium closed unexpectedly. A crash report could help us fix the issue you ran into and prevent it from happening again."
+    "context": "Introductory paragraph shown when one or more Hedia crash reports are available.",
+    "message": "Hedia closed unexpectedly. A crash report could help us fix the issue you ran into and prevent it from happening again."
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_PRIVACY",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_PRIVACY",
     "source": "components/new_or_sad_tab_strings.grdp",
-    "context": "Paragraph warning that a crash report may contain sensitive information from Helium's memory.",
-    "message": "A crash report may incidentally include some sensitive data present in Helium's memory at the time of crash."
+    "context": "Paragraph warning that a crash report may contain sensitive information from Hedia's memory.",
+    "message": "A crash report may incidentally include some sensitive data present in Hedia's memory at the time of crash."
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_OPTIONAL",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_OPTIONAL",
     "source": "components/new_or_sad_tab_strings.grdp",
     "context": "Paragraph explaining that no crash report has been sent yet and that sending reports is optional.",
     "message": "Nothing has been sent yet. Sending a crash report is optional."
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_SEND_REPORT",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_SEND_REPORT",
     "source": "components/new_or_sad_tab_strings.grdp",
     "context": "In Title Case: Button label for sending one or more crash reports. The report count is shown for multiple reports. [ICU Syntax]",
     "message": "{COUNT, plural, =1 {Send Report} other {Send # Reports}}"
   },
   {
-    "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_SEND_REPORT",
+    "name": "IDS_HEDIA_CRASH_REPORTING_DIALOG_SEND_REPORT",
     "source": "components/new_or_sad_tab_strings.grdp",
     "context": "Button label for sending one or more crash reports. The report count is shown for multiple reports. [ICU Syntax]",
     "message": "{COUNT, plural, =1 {Send report} other {Send # reports}}"
@@ -1509,13 +1509,13 @@
   {
     "name": "IDS_CRASH_DISABLED_MESSAGE",
     "source": "components/components_chromium_strings.grd",
-    "context": "The explanatory message for helium://crashes when crash reporting is disabled",
-    "message": "Crash reporting is disabled in Helium settings or by policy."
+    "context": "The explanatory message for hedia://crashes when crash reporting is disabled",
+    "message": "Crash reporting is disabled in Hedia settings or by policy."
   },
   {
     "name": "IDS_CRASH_BUG_LINK_LABEL",
     "source": "components/crash_strings.grdp",
-    "context": "Link text for creating an issue with additional details in Helium's GitHub repo",
+    "context": "Link text for creating an issue with additional details in Hedia's GitHub repo",
     "message": "Create an issue with details"
   },
   {
@@ -1723,106 +1723,106 @@
     "message": "Show the zoom indicator in the address bar"
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_HEADER",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_HEADER",
     "source": "components/page_info_strings.grdp",
     "context": "The title of the fingerprinting protection row and subpage in Page Info.",
     "message": "Fingerprinting protection"
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_TOOLTIP",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_TOOLTIP",
     "source": "components/page_info_strings.grdp",
     "context": "Tooltip for the fingerprinting protection row in Page Info.",
     "message": "Manage fingerprinting protection for this site"
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_DESCRIPTION",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_DESCRIPTION",
     "source": "components/page_info_strings.grdp",
-    "context": "Explanation of how Helium fingerprinting protection works.",
-    "message": "When fingerprinting protection is enabled, Helium adds noise to certain browser features to make it harder for sites to track and profile you."
+    "context": "Explanation of how Hedia fingerprinting protection works.",
+    "message": "When fingerprinting protection is enabled, Hedia adds noise to certain browser features to make it harder for sites to track and profile you."
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_BREAKAGE",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_BREAKAGE",
     "source": "components/page_info_strings.grdp",
-    "context": "Explanation of how disabling Helium's fingerprinting protection may fix privacy-invasive websites, but will reduce user's privacy.",
+    "context": "Explanation of how disabling Hedia's fingerprinting protection may fix privacy-invasive websites, but will reduce user's privacy.",
     "message": "Turning off the protection will reduce your privacy, but may fix site features that require fingerprinting."
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_GLOBALLY_DISABLED",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_GLOBALLY_DISABLED",
     "source": "components/page_info_strings.grdp",
     "context": "Explanation shown when the site toggle is unavailable because fingerprinting protection is disabled globally.",
-    "message": "Fingerprinting protection is turned off in Helium settings."
+    "message": "Fingerprinting protection is turned off in Hedia settings."
   },
   {
-    "name": "IDS_PAGE_INFO_HELIUM_NOISE_SETTINGS_BUTTON",
+    "name": "IDS_PAGE_INFO_HEDIA_NOISE_SETTINGS_BUTTON",
     "source": "components/page_info_strings.grdp",
-    "context": "A button label that opens Helium's global fingerprinting protection settings page.",
+    "context": "A button label that opens Hedia's global fingerprinting protection settings page.",
     "message": "Manage fingerprinting protection"
   },
   {
-    "name": "IDS_PAGE_INFO_STATE_TEXT_HELIUM_DRM_ASK",
+    "name": "IDS_PAGE_INFO_STATE_TEXT_HEDIA_DRM_ASK",
     "source": "components/page_info_strings.grdp",
     "context": "The Page Info label shown if the Widevine DRM permission is in the ask state and the site can prompt the user to play protected content.",
     "message": "Can ask to play protected content"
   },
   {
-    "name": "IDS_HELIUM_DRM_INSTALL_FRAGMENT",
+    "name": "IDS_HEDIA_DRM_INSTALL_FRAGMENT",
     "source": "chrome/app/generated_resources.grd",
     "context": "First DRM permission request following the site name",
     "message": "Install Widevine to play protected content"
   },
   {
-    "name": "IDS_HELIUM_DRM_PLAYBACK_FRAGMENT",
+    "name": "IDS_HEDIA_DRM_PLAYBACK_FRAGMENT",
     "source": "chrome/app/generated_resources.grd",
     "context": "Site DRM permission request following the site name",
     "message": "Use Widevine to play protected content"
   },
   {
-    "name": "IDS_HELIUM_DRM_INSTALL_EXPLANATION",
+    "name": "IDS_HEDIA_DRM_INSTALL_EXPLANATION",
     "source": "chrome/app/generated_resources.grd",
     "context": "Privacy explanation for first-time DRM installation",
-    "message": "Widevine is closed-source DRM software from Google. Some sites need it to play protected content. If you allow this, Helium will install it now and ask again before another site uses it. Sites that use Widevine will be able to see which protected formats your device supports, which could help them fingerprint and track you.\n\nBy installing Widevine, you agree to Google's terms of use. Helium is unable to inspect or verify the contents of the Widevine component, and is not responsible for any loss or damage from your use of it."
+    "message": "Widevine is closed-source DRM software from Google. Some sites need it to play protected content. If you allow this, Hedia will install it now and ask again before another site uses it. Sites that use Widevine will be able to see which protected formats your device supports, which could help them fingerprint and track you.\n\nBy installing Widevine, you agree to Google's terms of use. Hedia is unable to inspect or verify the contents of the Widevine component, and is not responsible for any loss or damage from your use of it."
   },
   {
-    "name": "IDS_HELIUM_DRM_PLAYBACK_EXPLANATION",
+    "name": "IDS_HEDIA_DRM_PLAYBACK_EXPLANATION",
     "source": "chrome/app/generated_resources.grd",
     "context": "Privacy explanation for DRM playback",
     "message": "This site will be able to see which protected formats your device supports, which could help it fingerprint and track you. Allow only if you trust this site."
   },
   {
-    "name": "IDS_HELIUM_DRM_BLOCK_BY_DEFAULT",
+    "name": "IDS_HEDIA_DRM_BLOCK_BY_DEFAULT",
     "source": "chrome/app/generated_resources.grd",
     "context": "Checkbox in the Widevine install and playback prompts, next to the Allow and Block buttons. When checked, every site other than the current one is blocked from using Widevine unless the user has allowed it.",
     "message": "Block on other sites by default"
   },
   {
-    "name": "IDS_HELIUM_DRM_DOWNLOADING",
+    "name": "IDS_HEDIA_DRM_DOWNLOADING",
     "source": "chrome/app/generated_resources.grd",
     "context": "Shown in the Widevine prompt while the component downloads",
     "message": "Installing Widevine..."
   },
   {
-    "name": "IDS_HELIUM_DRM_FAILED",
+    "name": "IDS_HEDIA_DRM_FAILED",
     "source": "chrome/app/generated_resources.grd",
     "context": "Shown in the Widevine prompt after a failed installation",
     "message": "Couldn't install Widevine."
   },
   {
-    "name": "IDS_HELIUM_DRM_SERVICES_DISABLED",
+    "name": "IDS_HEDIA_DRM_SERVICES_DISABLED",
     "source": "chrome/app/generated_resources.grd",
     "context": "Shown in the Widevine prompt when Widevine can't be downloaded because component updates are turned off",
-    "message": "Widevine can't be installed while component updates are turned off. Turn them on in Helium services, then reload this page."
+    "message": "Widevine can't be installed while component updates are turned off. Turn them on in Hedia services, then reload this page."
   },
   {
-    "name": "IDS_HELIUM_DRM_OPEN_SETTINGS",
+    "name": "IDS_HEDIA_DRM_OPEN_SETTINGS",
     "source": "chrome/app/generated_resources.grd",
-    "context": "Button in the Widevine prompt that opens the Helium services settings page, where component updates can be turned on",
-    "message": "Open Helium services"
+    "context": "Button in the Widevine prompt that opens the Hedia services settings page, where component updates can be turned on",
+    "message": "Open Hedia services"
   },
   {
-    "name": "IDS_HELIUM_DRM_RELAUNCH_MESSAGE",
+    "name": "IDS_HEDIA_DRM_RELAUNCH_MESSAGE",
     "source": "chrome/app/generated_resources.grd",
     "context": "Shown in the Widevine prompt when the browser has to relaunch before it can use the installed Widevine",
-    "message": "Relaunch Helium to finish installing Widevine."
+    "message": "Relaunch Hedia to finish installing Widevine."
   },
   {
     "name": "IDS_EXTENSION_DEBUGGER_ACTIVE",
@@ -1891,16 +1891,16 @@
     "message": "Containers"
   },
   {
-    "name": "IDS_HELIUM_APPROVE_UPDATE_MENU_ITEM",
+    "name": "IDS_HEDIA_APPROVE_UPDATE_MENU_ITEM",
     "source": "chrome/app/chromium_strings.grd",
-    "context": "App menu item that installs a Helium update that couldn't be installed automatically. macOS may ask for an administrator password. Mac-only.",
-    "message": "Update Helium"
+    "context": "App menu item that installs a Hedia update that couldn't be installed automatically. macOS may ask for an administrator password. Mac-only.",
+    "message": "Update Hedia"
   },
   {
-    "name": "IDS_HELIUM_APPROVE_UPDATE_STATUS",
+    "name": "IDS_HEDIA_APPROVE_UPDATE_STATUS",
     "source": "chrome/app/chromium_strings.grd",
-    "context": "Status on the About page when a Helium update is waiting for the user to install it from the app menu. Mac-only.",
-    "message": "Version <ph name=\"VERSION\">$1<ex>0.22.1.1</ex></ph> needs your approval to install. Choose \"Update Helium\" in the menu to continue."
+    "context": "Status on the About page when a Hedia update is waiting for the user to install it from the app menu. Mac-only.",
+    "message": "Version <ph name=\"VERSION\">$1<ex>0.22.1.1</ex></ph> needs your approval to install. Choose \"Update Hedia\" in the menu to continue."
   },
   {
     "name": "IDS_CONTENT_CONTEXT_SYSTEM_TRANSLATE",
@@ -1912,13 +1912,13 @@
     "name": "IDS_KEYCHAIN_STARTUP_ERROR",
     "source": "chrome/app/generated_resources.grd",
     "context": "Startup error shown when the browser cannot access its macOS Keychain encryption key.",
-    "message": "Helium couldn't access the macOS Keychain. To protect your data, the browser will close. If prompted by macOS, allow access to Helium's encryption key. Quit any other copies of Helium, then reopen it."
+    "message": "Hedia couldn't access the macOS Keychain. To protect your data, the browser will close. If prompted by macOS, allow access to Hedia's encryption key. Quit any other copies of Hedia, then reopen it."
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
     "source": "chrome/app/settings_chromium_strings.grdp",
-    "context": "The text displayed when Helium is launched on Linux, but has no existing .desktop file.",
-    "message": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
+    "context": "The text displayed when Hedia is launched on Linux, but has no existing .desktop file.",
+    "message": "Hedia cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>hedia.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
   },
   {
     "name": "IDS_CXMENU_NO_CONTAINER",
@@ -2011,500 +2011,500 @@
     "message": "Temporary <ph name=\"TAG\">$1<ex>3F9A</ex></ph>"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "The title of the Helium setup onboarding page.",
-    "message": "Helium Setup"
+    "name": "IDS_HEDIA_ONBOARDING_PAGE_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "The title of the Hedia setup onboarding page.",
+    "message": "Hedia Setup"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_BUTTON_USE_DEFAULTS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label that skips detailed setup and applies the default onboarding choices.",
     "message": "Use defaults"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_BUTTON_CONFIGURE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_BUTTON_CONFIGURE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label that starts the detailed onboarding setup flow.",
     "message": "Configure"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_BUTTON_NEXT",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_BUTTON_NEXT",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label to continue to the next onboarding step.",
     "message": "Next"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_BUTTON_BACK",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_BUTTON_BACK",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label to return to the previous onboarding step.",
     "message": "Back"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_BUTTON_LETS_GO",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_BUTTON_LETS_GO",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label that finishes onboarding and opens the browser.",
     "message": "Let's go!"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PARTNER_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PARTNER_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Badge title shown for partner services in onboarding.",
-    "message": "Helium Partner"
+    "message": "Hedia Partner"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PARTNER_TOOLTIP",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Tooltip explaining why a listed service is marked as a Helium partner.",
-    "message": "Paying for this service will support the development of Helium."
+    "name": "IDS_HEDIA_ONBOARDING_PARTNER_TOOLTIP",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Tooltip explaining why a listed service is marked as a Hedia partner.",
+    "message": "Paying for this service will support the development of Hedia."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_WELCOME_GREETING",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Main greeting on the first onboarding screen.",
-    "message": "Meet Helium"
+    "message": "Meet Hedia"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_WELCOME_BODY",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Introductory body text on the first onboarding screen.",
-    "message": "Configure Helium to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing."
+    "message": "Configure Hedia to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_TERMS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_WELCOME_TERMS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Legal note shown during onboarding. Keep each BEGIN/END placeholder pair around its corresponding link text, but move the pairs as needed for a natural translation.",
     "message": "By continuing, you agree to the <ph name=\"BEGIN_LINK_PRIVACY\">$1</ph>privacy policy<ph name=\"END_LINK_PRIVACY\">$2</ph> and <ph name=\"BEGIN_LINK_TERMS\">$3</ph>terms of use<ph name=\"END_LINK_TERMS\">$4</ph>."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Footer text explaining that setup can be skipped but Helium services require consent.",
-    "message": "If you use defaults, Helium services will be automatically enabled."
+    "name": "IDS_HEDIA_ONBOARDING_WELCOME_FOOTER",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Footer text explaining that setup can be skipped but Hedia services require consent.",
+    "message": "If you use defaults, Hedia services will be automatically enabled."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_FINISH_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title on the final onboarding screen.",
     "message": "Ready to browse?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_FINISH_BODY",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Body text on the final onboarding screen.",
-    "message": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again."
+    "message": "The setup is complete, thank you for choosing Hedia. Time to enjoy the internet again."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the onboarding screen for Helium services consent.",
-    "message": "Helium services"
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the onboarding screen for Hedia services consent.",
+    "message": "Hedia services"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SUBTITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Subtitle explaining when Helium services consent choices take effect.",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_SUBTITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Subtitle explaining when Hedia services consent choices take effect.",
     "message": "Services are not active until you consent to using them. Changes will be applied after you go to the next page."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the global toggle for connecting to Helium services.",
-    "message": "Allow connecting to Helium services"
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_CONNECTION_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the global toggle for connecting to Hedia services.",
+    "message": "Allow connecting to Hedia services"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Description of the global Helium services toggle.",
-    "message": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Helium will not make any web requests."
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Description of the global Hedia services toggle.",
+    "message": "Hedia services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Hedia will not make any web requests."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the toggle for downloading the Helium bangs list.",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_BANGS_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the toggle for downloading the Hedia bangs list.",
     "message": "Allow downloading the !bangs list"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Description of the toggle for downloading the Helium bangs list.",
-    "message": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work."
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Description of the toggle for downloading the Hedia bangs list.",
+    "message": "Hedia will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for proxying extension downloads and updates.",
     "message": "Proxy extension downloads and updates"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for proxying extension downloads and updates.",
-    "message": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work."
+    "message": "When enabled, Hedia will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_UBLOCK_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for downloading uBlock Origin filter lists.",
     "message": "Allow downloading filter lists for uBlock Origin"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for downloading uBlock Origin filter lists.",
-    "message": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying."
+    "message": "Hedia will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Hedia. Optional filter lists will be requested without proxying."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the toggle for automatic browser updates on platforms where Helium updates the browser.",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the toggle for automatic browser updates on platforms where Hedia updates the browser.",
     "message": "Allow automatic browser updates"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Description of the toggle for automatic browser updates on platforms where Helium updates the browser.",
-    "message": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates."
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Description of the toggle for automatic browser updates on platforms where Hedia updates the browser.",
+    "message": "Hedia will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for automatic component updates on Linux.",
     "message": "Allow automatic component updates"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for automatic component updates on Linux.",
-    "message": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week."
+    "message": "Hedia will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Hedia package updates at least every week."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for downloading spell check dictionary files.",
     "message": "Allow downloading dictionary files for spell checking"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for downloading spell check dictionary files.",
-    "message": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work."
+    "message": "Hedia will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for detecting network sign-in pages, such as captive portals on public Wi-Fi.",
     "message": "Detect network sign-in pages"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_CONNECTIVITY_CHECK_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for detecting network sign-in pages, such as captive portals on public Wi-Fi.",
-    "message": "When a secure website fails to load, Helium checks whether the network wants you to sign in first, like on hotel or airport Wi-Fi. The check is an empty request that doesn't include any of your data."
+    "message": "When a secure website fails to load, Hedia checks whether the network wants you to sign in first, like on hotel or airport Wi-Fi. The check is an empty request that doesn't include any of your data."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_WEB_PUSH_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_WEB_PUSH_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the toggle for receiving web push notifications.",
     "message": "Allow receiving push notifications"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_WEB_PUSH_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_WEB_PUSH_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description of the toggle for receiving web push notifications.",
-    "message": "Websites you allow to send notifications can deliver them through the Helium push server, even when they aren't open. Helium only connects to it while at least one website is subscribed. When disabled, websites can't subscribe to push notifications."
+    "message": "Websites you allow to send notifications can deliver them through the Hedia push server, even when they aren't open. Hedia only connects to it while at least one website is subscribed. When disabled, websites can't subscribe to push notifications."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the option describing custom Helium services instances.",
-    "message": "Use your own instance of Helium services"
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_INSTANCE_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the option describing custom Hedia services instances.",
+    "message": "Use your own instance of Hedia services"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Description of the option describing custom Helium services instances.",
-    "message": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings."
+    "name": "IDS_HEDIA_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Description of the option describing custom Hedia services instances.",
+    "message": "You can host your own instance of Hedia services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Hedia settings."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the onboarding screen for selecting a default search engine.",
     "message": "Choose a search engine"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_SUBTITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_SUBTITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Subtitle for the onboarding screen for selecting a default search engine.",
     "message": "You can change your choice later in Settings. Search engines are sorted by privacy."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description for privacy-first search engines in onboarding.",
     "message": "A privacy-first search engine which doesn't profile or track you."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_SMALL",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_CATEGORIES_SMALL",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description for smaller search engines that are more private than mainstream engines but not privacy-focused.",
     "message": "Transparent, but not privacy-focused. Offers better privacy than mainstream search engines."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_MAINSTREAM",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_CATEGORIES_MAINSTREAM",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description for mainstream search engines in onboarding.",
     "message": "A mainstream search engine which collects extensive personal data."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description for a custom search engine in onboarding.",
-    "message": "A custom search engine. Its privacy wasn't verified by Helium."
+    "message": "A custom search engine. Its privacy wasn't verified by Hedia."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_DUCKDUCKGO",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_DUCKDUCKGO",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of DuckDuckGo as a search engine option.",
     "message": "Privacy-focused. Relies on Bing for results. Promises not to track or profile you."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_KAGI",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_KAGI",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Kagi as a search engine option.",
     "message": "Privacy-focused. Doesn't use Google or Bing. Has custom ranking. Requires a paid account. No ads, tracking, or profiling."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_QWANT",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_QWANT",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Qwant as a search engine option.",
     "message": "Based in Europe. Relies on Bing for results. Sends tracking data to Microsoft."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_ECOSIA",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_ECOSIA",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Ecosia as a search engine option.",
     "message": "May plant trees for clicking ads. Relies on Google and Bing for results. Sends tracking data to Google and Microsoft."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BING",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_BING",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Bing as a search engine option.",
     "message": "Collects extensive personal data. Privacy controls are buried and limited. Subjectively overwhelming UI."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_GOOGLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_GOOGLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Google as a search engine option.",
     "message": "It's Google. It dominates the search market, collects extensive personal data, and profiles you."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_STARTPAGE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_STARTPAGE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Startpage as a search engine option.",
     "message": "Privacy-focused. Relies on Google and Bing for results. Promises not to track or profile you."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BRAVE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_SEARCH_ENGINES_BRAVE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Brave as a search engine option.",
     "message": "Privacy-focused. Doesn't use Google or Bing. Promises not to track or profile you. May show promotions related to Brave services."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Title of the onboarding screen asking whether Helium should be the default browser.",
-    "message": "Ready to switch to Helium?"
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Title of the onboarding screen asking whether Hedia should be the default browser.",
+    "message": "Ready to switch to Hedia?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Subtitle of the onboarding screen asking whether Helium should be the default browser.",
-    "message": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Helium by default?"
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Subtitle of the onboarding screen asking whether Hedia should be the default browser.",
+    "message": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Hedia by default?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Label for the option to make Helium the default browser.",
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_YES",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Label for the option to make Hedia the default browser.",
     "message": "Yes"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_NO",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Label for the option to keep the current default browser.",
     "message": "No"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Description for the option to make Helium the default browser.",
-    "message": "Make Helium my default browser."
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Description for the option to make Hedia the default browser.",
+    "message": "Make Hedia my default browser."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Description for the option to keep the current default browser.",
-    "message": "Just trying Helium for now."
+    "message": "Just trying Hedia for now."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the onboarding screen for importing browser data.",
     "message": "Import from other browsers"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_SUBTITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_SUBTITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Subtitle of the onboarding screen for importing browser data.",
     "message": "Transfer your bookmarks, history, and extensions from other browsers."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_PROMPT_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_PROMPT_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the prompt asking to look for other browsers before showing import options.",
     "message": "Find browsers to import from"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_PROMPT_PERMISSION",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_PROMPT_PERMISSION",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Explanation asking for permission to look for other browsers before choosing data to import.",
-    "message": "Allow Helium to look for other browsers on this device so you can choose what to transfer."
+    "message": "Allow Hedia to look for other browsers on this device so you can choose what to transfer."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_ALLOW",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
-    "context": "Button that allows Helium to look for browsers to import data from.",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_ALLOW",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
+    "context": "Button that allows Hedia to look for browsers to import data from.",
     "message": "Allow"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_REFRESH",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_REFRESH",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Accessible label and tooltip for the icon-only button that looks for browsers to import data from again, after the user has changed macOS permissions.",
     "message": "Refresh"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_NO_BROWSERS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_NO_BROWSERS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Notice shown when no previous browsers are available to import data from.",
     "message": "No compatible browsers could be found."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_DISCOVERY_ERROR",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_DISCOVERY_ERROR",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Error shown when looking for browsers fails. The user can retry using the Allow button.",
     "message": "An error occurred. Please try again."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_MAC_NOTICE_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_MAC_NOTICE_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the macOS-only banner below browser import options.",
     "message": "Don't see your previous browser?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_MAC_NOTICE_BODY",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_MAC_NOTICE_BODY",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Explanation of macOS browser detection permissions. Keep the BEGIN/END placeholder pair around the System Settings link, but move it as needed for a natural translation.",
-    "message": "macOS protects some browsers from being automatically detected. To see more options, allow Helium to access them in <ph name=\"BEGIN_LINK_SETTINGS\">$1</ph>System Settings<ph name=\"END_LINK_SETTINGS\">$2</ph>."
+    "message": "macOS protects some browsers from being automatically detected. To see more options, allow Hedia to access them in <ph name=\"BEGIN_LINK_SETTINGS\">$1</ph>System Settings<ph name=\"END_LINK_SETTINGS\">$2</ph>."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_BOOKMARKS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_BOOKMARKS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Label for bookmarks as an importable data type.",
     "message": "Bookmarks"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_HISTORY",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_HISTORY",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Label for history as an importable data type.",
     "message": "History"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DATA_IMPORT_EXTENSIONS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_DATA_IMPORT_EXTENSIONS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Label for extensions as an importable data type.",
     "message": "Extensions"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_TITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Title of the onboarding screen for choosing a password manager.",
     "message": "Password manager"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Subtitle of the onboarding screen for choosing a password manager.",
-    "message": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?"
+    "message": "Hedia doesn't have a built-in password manager. Would you like to install one from the Web Store?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_IMPORT_GUIDE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_IMPORT_GUIDE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Link label linking to a password manager import guide. Short title for a guide.",
     "message": "Import"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SETUP_GUIDE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_SETUP_GUIDE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Link label linking to a password manager setup guide. Short title for a guide.",
     "message": "Setup"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_PRIVACY",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_PRIVACY",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Link label linking to a password manager privacy policy. Short title for privacy policy.",
     "message": "Privacy"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_INSTALL",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_INSTALL",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Button label to install a password manager extension, CTA.",
     "message": "Install"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_INSTALLED",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_INSTALLED",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Status label shown when a password manager extension is installed.",
     "message": "Installed"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_ERROR",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_ERROR",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Prefix label shown before a password manager install error.",
     "message": "Error:"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Proton Pass as a password manager option.",
     "message": "Secure and privacy-focused password manager with open-source clients. Stores data only in Europe. Free with an optional paid plan."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_BITWARDEN",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_BITWARDEN",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Bitwarden as a password manager option.",
     "message": "Secure and the most popular open-source password manager. Offers data storage in Europe or US. Free with an optional paid plan. Can be self-hosted."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of 1Password as a password manager option.",
-    "message": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration."
+    "message": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Hedia without extra configuration."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_DASHLANE",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_DASHLANE",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of Dashlane as a password manager option.",
     "message": "Popular, paid, and closed-source password manager. Stores data in Europe. Known for aggressive upselling tactics."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of iCloud Passwords as a password manager option.",
     "message": "Free and closed-source password manager by Apple. Nags about using Safari, requires re-authentication on browser restart, and can't generate passwords."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_KEE_PASS_XC",
-    "source": "components/helium_onboarding/helium_onboarding_strings.grdp",
+    "name": "IDS_HEDIA_ONBOARDING_PASSWORD_MANAGERS_KEE_PASS_XC",
+    "source": "components/hedia_onboarding/hedia_onboarding_strings.grdp",
     "context": "Onboarding description of KeePassXC as a password manager option.",
     "message": "Free, local, and open-source password manager for advanced users. Requires technical knowledge to set up and use. Cannot sync without extra software."
   }
